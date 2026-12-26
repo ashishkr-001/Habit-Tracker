@@ -1,0 +1,8 @@
+# Local clasp link (contains personal Script ID)
+.clasp.json
+
+# OS / editor / node artifacts
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
